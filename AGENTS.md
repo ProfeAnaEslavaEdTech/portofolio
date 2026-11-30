@@ -44,7 +44,7 @@ Commit as **KnowledgeCrafterEduTech** with `283953827+KnowledgeCrafterEduTech@us
 ## GitHub identity — who signs what (Ana Eslava-Graterol, 30 Nov 2026)
 
 - **ProfeAnaEslavaEdTech is a GitHub organization.** It owns the repositories, and GitHub Pages publishes them at `profeanaeslavaedtech.github.io`.
-- **Ana's personal GitHub account is KnowledgeCrafterEduTech,** a member of that organization. An organization cannot open pull requests or issues, so everything filed or signed on GitHub goes from KnowledgeCrafterEduTech: commits, pull requests, issues, reviews, comments, forks, and the `w3id.org/mllde` registration (a pull request to `perma-id/w3id.org`).
+- **Ana's personal GitHub account is KnowledgeCrafterEduTech,** a member of that organization. An organization cannot open pull requests or issues, so everything filed or signed on GitHub goes from KnowledgeCrafterEduTech: commits, pull requests, issues, reviews, comments, forks, and the `w3id.org/mllde` registration (a pull request to `perma-id/w3id.org`: [#7352](https://github.com/perma-id/w3id.org/pull/7352), opened on 30 Nov 2026 and pending acceptance; until it merges, write "requested", never "registered").
 - **Any "maintainer", "GitHub username" or contact field** names KnowledgeCrafterEduTech, with the organization alongside: "GitHub username: KnowledgeCrafterEduTech · Organization: ProfeAnaEslavaEdTech".
 - **Never present the organization as a person,** and never file anything on GitHub from another account without Ana's go-ahead.
 
