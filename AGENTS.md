@@ -96,6 +96,12 @@ How agents working for Ana apply it:
 - **SLA (second language acquisition) is the research field, not a teaching method.** MLLDE does not replace the formal teaching of ESP (English for specific purposes) in engineering schools and multidisciplinary universities: it extends it beyond the classroom.
 - Both terms are in the MLLDE glossary (`mllde-xapi/tk-coachai-mllde.html#g-mobile-first` and `#g-sla`); write them for a reader who is a linguist, not a technician.
 
+## Scope of MLLDE: mobile-first language learning design (Ana Eslava-Graterol, 30 Nov 2026)
+
+- **MLLDE is only for language learning.** It is anchored in the CEFR (Common European Framework of Reference for Languages) and can be applied to any language the CEFR describes. It is not a model for other kinds of learning.
+- **It is not a classroom model.** Write "mobile-first language learning design" / «diseño mobile-first del aprendizaje de lenguas», never "AI governance in the classroom" or «en el aula». "Outside the classroom" / «fuera del aula» stays where it says that the learner practises beyond class.
+- **Ricardo Casañ-Pitarch's contribution is "task automation with AI"** / «automatización de tareas con IA», adapted to each learner and held by a harness.
+
 ## Nothing unfinished goes to a client (Ana Eslava-Graterol, 26 Nov 2026)
 
 > «Regla general: no enviar cosas sin terminar sin alertarme. Los humanos nos cansamos y se nos pasan detalles críticos.»
