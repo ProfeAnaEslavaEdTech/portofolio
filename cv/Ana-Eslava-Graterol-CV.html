@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Eslava-Graterol — CV</title>
+<meta name="description" content="CV visual de Ana Eslava-Graterol — Learning Experience Designer · Instructional Designer · Investigadora (PhD, UPV). Diseño Ocean Ink.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1E2E; --canvas:#F7F8FC; --surface:#FFFFFF; --line:#E6E8F2; --muted:#5B5F77;
+  --primary:#3B5BD6; --primary-deep:#22307C; --on-primary:#FFFFFF;
+  --accent:#E8A33D; --accent-text:#9A5B00; --focus-ring:#3B5BD6;
+  --hero-gradient:linear-gradient(135deg,#3B5BD6,#E8A33D);
+  --font-display:'Fraunces',Georgia,serif; --font-body:'Inter',system-ui,sans-serif;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --ink:#EEF0F8; --canvas:#0F1120; --surface:#171A2B; --line:#2A2D44; --muted:#A6ADC8;
+  --primary:#9DB2FF; --primary-deep:#B9C8F6; --on-primary:#131A44;
+  --accent:#EEC272; --accent-text:#EEC272; --focus-ring:#9DB2FF;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme]){
+    --ink:#EEF0F8; --canvas:#0F1120; --surface:#171A2B; --line:#2A2D44; --muted:#A6ADC8;
+    --primary:#9DB2FF; --primary-deep:#B9C8F6; --on-primary:#131A44;
+    --accent:#EEC272; --accent-text:#EEC272; --focus-ring:#9DB2FF; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.6;}
+.wrap{max-width:860px;margin:0 auto;padding:32px 24px 56px;}
+a{color:var(--primary);text-decoration:none;border-bottom:1px solid transparent;}
+a:hover{border-bottom-color:currentColor;}
+.nt{font-size:.74em;color:var(--muted);font-weight:500;white-space:nowrap;}
+:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px;border-radius:4px;}
+
+/* ---------- Controls ---------- */
+.controls{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-bottom:12px;}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface);}
+.seg button{min-height:38px;padding:6px 16px;border:0;background:transparent;color:var(--muted);font:600 14px/1 var(--font-body);cursor:pointer;}
+.seg button[aria-pressed="true"]{background:var(--primary);color:var(--on-primary);}
+.toggle{min-height:38px;padding:6px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 14px/1 var(--font-body);cursor:pointer;display:inline-flex;align-items:center;gap:7px;}
+
+/* ---------- Header ---------- */
+header{padding-top:4px;}
+h1{font-family:var(--font-display);font-weight:700;color:var(--primary-deep);font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.01em;}
+.role{font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--primary);font-size:12.5px;line-height:1.5;margin:0 0 14px;}
+.contact{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--muted);margin:0 0 18px;}
+.contact a{color:var(--primary);}
+.rule{height:4px;border-radius:4px;background:var(--hero-gradient);margin:0 0 28px;}
+
+/* ---------- Sections ---------- */
+section{margin:0 0 28px;}
+.kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);font-size:12px;margin:0 0 4px;}
+h2{font-family:var(--font-display);font-weight:600;color:var(--primary-deep);font-size:21px;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);}
+.lead{font-size:16.5px;margin:0;max-width:68ch;}
+
+/* ---------- Experience entries ---------- */
+.entry{margin:0 0 18px;}
+.entry-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;}
+.entry-title{font-family:var(--font-body);font-weight:700;color:var(--ink);font-size:16px;margin:0;}
+.entry-org{font-weight:600;color:var(--primary);}
+.entry-date{font-size:13px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums;}
+.entry ul{margin:7px 0 0;padding:0 0 0 18px;}
+.entry li{margin:0 0 4px;max-width:70ch;}
+.entry li::marker{color:var(--accent-text);}
+
+/* ---------- Education / research ---------- */
+.block{margin:0 0 14px;}
+.block-title{font-weight:700;color:var(--ink);margin:0;}
+.block-sub{color:var(--muted);font-size:14px;margin:2px 0 4px;}
+.refs{margin:0;padding:0 0 0 18px;}
+.refs li{margin:0 0 7px;font-size:14.5px;max-width:72ch;}
+.refs li::marker{color:var(--primary);}
+
+/* ---------- Chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 13px;border-radius:999px;font:600 13.5px/1.3 var(--font-body);background:var(--surface);border:1px solid var(--line);color:var(--ink);}
+.chip-lang{background:#DCE4FB;color:#22307C;border-color:transparent;}
+:root[data-theme="dark"] .chip-lang{background:#22307C;color:#DCE4FB;}
+.skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;}
+.skillgrid .cat{font-weight:700;color:var(--primary-deep);font-size:13.5px;margin:10px 0 2px;}
+.skillgrid p{margin:0;font-size:14px;color:var(--ink);max-width:none;}
+.kwline{font-size:13px;color:var(--muted);line-height:1.7;max-width:none;margin:12px 0 0;}
+
+/* ---------- Two-col certs ---------- */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;}
+.cols2 .cat{font-weight:700;color:var(--primary-deep);font-size:13.5px;margin:8px 0 2px;}
+.cols2 ul{margin:0;padding:0 0 0 18px;}
+.cols2 li{margin:0 0 3px;font-size:13.5px;}
+.cols2 li::marker{color:var(--primary);}
+
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+
+[hidden]{display:none!important;}
+@media (max-width:620px){.skillgrid,.cols2{grid-template-columns:1fr;}}
+
+/* ---------- Print (clean light PDF, roomy) ---------- */
+@media print{
+  :root{--canvas:#FFFFFF;}
+  .controls{display:none!important;}
+  .wrap{max-width:none;padding:0;}
+  body{font-size:10.3pt;line-height:1.5;}
+  h1{font-size:25pt;margin-bottom:4px;}
+  .role{font-size:8.6pt;margin-bottom:9px;}
+  .contact{font-size:9.2pt;margin-bottom:12px;}
+  .rule{margin-bottom:18px;height:3px;}
+  section{margin-bottom:16px;}
+  .kicker{display:none;}
+  h2{font-size:13pt;margin-bottom:9px;padding-bottom:5px;break-after:avoid;}
+  .lead{font-size:10.3pt;max-width:none;}
+  .entry{margin-bottom:13px;break-inside:avoid;}
+  .entry li{margin-bottom:4px;max-width:none;}
+  .entry ul{margin-top:5px;}
+  .entry-title,.entry li{font-size:10pt;}
+  .block{margin-bottom:11px;break-inside:avoid;}
+  .block-sub{font-size:9.3pt;}
+  .refs li{font-size:9.4pt;margin-bottom:5px;max-width:none;}
+  .cols2 li,.skillgrid p{font-size:9.4pt;}
+  .skillgrid{gap:8px 28px;}
+  .skillgrid p{margin-bottom:4px;}
+  .chip{font-size:9.3pt;padding:4px 12px;}
+  .chips{gap:7px;}
+  a{color:var(--primary-deep);border:0;}
+  .nt{display:none;}
+  footer{margin-top:22px;}
+}
+@page{margin:14mm 15mm;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Language / Idioma">
+      <button id="btn-es" aria-pressed="true" onclick="setLang('es')">ES</button>
+      <button id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="toggle" id="themebtn" onclick="toggleTheme()" aria-label="Cambiar tema">
+      <span id="themeicon">☾</span> <span data-es="Oscuro" data-en="Dark">Oscuro</span>
+    </button>
+  </div>
+
+  <style>
+  @media print{
+    body{font-size:9.6pt;line-height:1.4;}
+    h1{font-size:21pt;margin-bottom:3px;}
+    .role{font-size:8.2pt;margin-bottom:7px;}
+    .contact{font-size:8.6pt;margin-bottom:9px;}
+    .rule{margin-bottom:12px;height:3px;}
+    section{margin-bottom:10px;}
+    h2{font-size:11.6pt;margin-bottom:6px;padding-bottom:4px;}
+    .lead{font-size:9.6pt;}
+    .entry{margin-bottom:8px;}
+    .entry-title,.entry li{font-size:9.3pt;}
+    .entry li{margin-bottom:2.5px;}
+    .entry ul{margin-top:4px;}
+    .block{margin-bottom:6px;}
+    .block-sub{font-size:8.7pt;}
+    .cols2 li,.skillgrid p{font-size:8.8pt;}
+    .skillgrid p{margin-bottom:3px;}
+    .skillgrid .cat,.cols2 .cat{font-size:9pt;margin:6px 0 2px;}
+    .chip{font-size:8.4pt;padding:3px 10px;}
+    .chips{gap:5px;}
+    footer{margin-top:12px;}
+  }
+  @page{margin:11mm 13mm;}
+  </style>
+  <header>
+    <h1>Ana Eslava-Graterol</h1>
+    <p class="role" data-es="Diseñadora Instruccional Senior · Diseñadora de Experiencias de Aprendizaje · Aprendizaje con IA" data-en="Senior Instructional Designer · Learning Experience Designer · AI-Enabled Learning">Senior Instructional Designer · Learning Experience Designer · AI-Enabled Learning</p>
+    <div class="contact">
+      <span>profeanaeslava@gmail.com</span>
+      <span data-es="Valencia (área metropolitana), España · remoto" data-en="Greater Valencia, Spain · remote">Greater Valencia, Spain · remote</span>
+      <a href="https://www.linkedin.com/in/anaeslava" target="_blank" rel="noopener">linkedin.com/in/anaeslava <span class="nt" data-es="(abre en pestaña nueva)" data-en="(opens in a new tab)">(opens in a new tab)</span></a>
+      <a href="https://profeanaeslavaedtech.github.io/portofolio/" target="_blank" rel="noopener"><span data-es="Portafolio" data-en="Portfolio">Portfolio</span> <span class="nt" data-es="(abre en pestaña nueva)" data-en="(opens in a new tab)">(opens in a new tab)</span></a>
+    </div>
+  </header>
+  <div class="rule"></div>
+
+  <section>
+    <p class="kicker" data-es="Perfil" data-en="Profile">Profile</p>
+    <h2 data-es="Perfil profesional" data-en="Professional profile">Professional profile</h2>
+    <p class="lead" data-es="Diseñadora Instruccional Senior y Diseñadora de Experiencias de Aprendizaje con más de 20 años convirtiendo contenido técnico complejo en aprendizaje claro y medible. Trabajo en formación técnica y regulada, cumplimiento, aprendizaje corporativo (L&amp;D) y diseño con IA. Diagnostico la causa raíz con análisis de puesto y tarea, diseño hacia atrás desde el resultado de negocio e integro la medición xAPI (Experience API) en el propio diseño, de modo que el impacto sea visible y auditable. Un perfil poco común: diseño la pedagogía y construyo la tecnología, de simuladores 3D y WebGL (Web Graphics Library) a formación web, usando IA bajo gobernanza humana. Bilingüe ES/EN." data-en="Senior Instructional Designer and Learning Experience Designer with 20+ years turning complex technical content into clear, measurable learning. I work across technical and regulated training, compliance, corporate L&amp;D and AI-enabled design. I diagnose the root cause with job and task analysis, design backward from the business outcome, and embed xAPI (Experience API) measurement into the design itself, so impact is visible and auditable. A rare hybrid: I design the pedagogy and build the technology, from 3D and WebGL (Web Graphics Library) simulators to web-based training, using AI under human governance. Bilingual ES/EN.">Senior Instructional Designer and Learning Experience Designer with 20+ years turning complex technical content into clear, measurable learning. I work across technical and regulated training, compliance, corporate L&amp;D and AI-enabled design. I diagnose the root cause with job and task analysis, design backward from the business outcome, and embed xAPI (Experience API) measurement into the design itself, so impact is visible and auditable. A rare hybrid: I design the pedagogy and build the technology, from 3D and WebGL (Web Graphics Library) simulators to web-based training, using AI under human governance. Bilingual ES/EN.</p>
+  </section>
+
+  <section>
+    <h2 data-es="Competencias clave" data-en="Core competencies">Core competencies</h2>
+    <div class="chips">
+      <span class="chip" data-es="Diseño de aprendizaje con IA" data-en="AI-enabled learning design">AI-enabled learning design</span>
+      <span class="chip" data-es="Diseño instruccional (ADDIE · SAM · Agile)" data-en="Instructional design (ADDIE · SAM · Agile)">Instructional design (ADDIE · SAM · Agile)</span>
+      <span class="chip" data-es="Formación de cumplimiento / regulada" data-en="Compliance / regulated training">Compliance / regulated training</span>
+      <span class="chip" data-es="Autoría Articulate (Storyline · Rise)" data-en="Articulate authoring (Storyline · Rise)">Articulate authoring (Storyline · Rise)</span>
+      <span class="chip" data-es="Diseño inverso (backward design)" data-en="Backward design">Backward design</span>
+      <span class="chip" data-es="Medición y evaluación (xAPI · SCORM · Kirkpatrick)" data-en="Measurement &amp; evaluation (xAPI · SCORM · Kirkpatrick)">Measurement &amp; evaluation (xAPI · SCORM · Kirkpatrick)</span>
+      <span class="chip" data-es="Dominio sin errores · diseño auditable" data-en="Zero-error mastery · audit-ready design">Zero-error mastery · audit-ready design</span>
+      <span class="chip" data-es="Simulación 3D y WebGL" data-en="3D &amp; WebGL simulation">3D &amp; WebGL simulation</span>
+      <span class="chip" data-es="Análisis con las partes interesadas" data-en="Stakeholder discovery">Stakeholder discovery</span>
+      <span class="chip" data-es="Accesibilidad (WCAG 2.1/2.2 · DUA)" data-en="Accessibility (WCAG 2.1/2.2 · UDL)">Accessibility (WCAG 2.1/2.2 · UDL)</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Experiencia" data-en="Experience">Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <p class="entry-title"><span data-es="Diseñadora Instruccional Senior y Diseñadora de Experiencias de Aprendizaje" data-en="Senior Instructional Designer &amp; Learning Experience Designer">Senior Instructional Designer &amp; Learning Experience Designer</span> — <span class="entry-org" data-es="Autónoma, España (remoto)" data-en="Self-employed, Spain (remote)">Self-employed, Spain (remote)</span></p>
+        <span class="entry-date">2019 – <span data-es="presente" data-en="present">present</span></span>
+      </div>
+      <ul>
+        <li data-es="&lt;b&gt;Simulador de un paso crítico Clase III (Modelo 100-AX)&lt;/b&gt; — aislé el único paso crítico con un análisis de puesto y tarea usando criterios DIF (dificultad, importancia, frecuencia), escribí objetivos medibles (Bloom, Mager) y construí un simulador 3D y WebGL (Web Graphics Library) en tiempo real donde el operario falla de forma segura, con un umbral de dominio sin errores y telemetría xAPI (Experience API)." data-en="&lt;b&gt;Class III critical-step simulator (Model 100-AX)&lt;/b&gt; — isolated the single critical step with a job and task analysis using DIF (Difficulty, Importance, Frequency) criteria, wrote measurable objectives (Bloom, Mager), and built a real-time 3D and WebGL (Web Graphics Library) simulator where the operator fails safely, with a zero-error mastery gate and xAPI (Experience API) telemetry."><b>Class III critical-step simulator (Model 100-AX)</b> — isolated the single critical step with a job and task analysis using DIF (Difficulty, Importance, Frequency) criteria, wrote measurable objectives (Bloom, Mager), and built a real-time 3D and WebGL (Web Graphics Library) simulator where the operator fails safely, with a zero-error mastery gate and xAPI (Experience API) telemetry.</li>
+        <li data-es="&lt;b&gt;Procedimiento de Respuesta ante Derrames Químicos (SOP)&lt;/b&gt; — microlearning de cumplimiento EHS (entorno, salud y seguridad) a partir de un procedimiento: análisis de tareas con DIF (dificultad, importancia, frecuencia), objetivos medibles, umbral de dominio sin errores, Kirkpatrick N1–N4, trazas SCORM 2004 / cmi5 / xAPI (Experience API), ayuda de trabajo y lista de verificación, ES/EN." data-en="&lt;b&gt;Chemical Spill Response SOP&lt;/b&gt; — EHS (Environment, Health and Safety) compliance micro-learning from a procedure: job and task analysis with DIF (Difficulty, Importance, Frequency), measurable objectives, zero-error mastery gate, Kirkpatrick L1–L4, SCORM 2004 / cmi5 / xAPI (Experience API) evidence trails, job aid and checklist, EN/ES."><b>Chemical Spill Response SOP</b> — EHS (Environment, Health and Safety) compliance micro-learning from a procedure: job and task analysis with DIF (Difficulty, Importance, Frequency), measurable objectives, zero-error mastery gate, Kirkpatrick L1–L4, SCORM 2004 / cmi5 / xAPI (Experience API) evidence trails, job aid and checklist, EN/ES.</li>
+        <li data-es="&lt;b&gt;Solución de tutoría con IA gobernada&lt;/b&gt; — arquitectura de seis agentes con bases de conocimiento, prompts y salvaguardas, medición xAPI (Experience API) y una persona en el circuito. Bajo el principio «Measure, Not Decide», la IA aporta evidencia, un motor (determinista) calcula y una persona decide." data-en="&lt;b&gt;Governed AI tutoring solution&lt;/b&gt; — six-agent architecture with knowledge bases, prompts and guardrails, xAPI (Experience API) measurement and a human in the loop. Under &quot;Measure, Not Decide&quot;, the AI returns evidence, a deterministic engine computes, and a person decides."><b>Governed AI tutoring solution</b> — six-agent architecture with knowledge bases, prompts and guardrails, xAPI (Experience API) measurement and a human in the loop. Under "Measure, Not Decide", the AI returns evidence, a deterministic engine computes, and a person decides.</li>
+        <li data-es="&lt;b&gt;Curso gamificado de seis niveles&lt;/b&gt; — SAM + ciclo IPO, Documento de Diseño de Alto Nivel completo; 10/10 en diseño inclusivo (UPV), cero errores de navegación en pruebas de usabilidad. Incluye un módulo escape-room." data-en="&lt;b&gt;Six-level gamified course&lt;/b&gt; — SAM + IPO cycle, full High-Level Design Document; 10/10 for inclusive design (UPV), zero navigation errors in usability testing. Includes an escape-room module."><b>Six-level gamified course</b> — SAM + IPO cycle, full High-Level Design Document; 10/10 for inclusive design (UPV), zero navigation errors in usability testing. Includes an escape-room module.</li>
+        <li data-es="&lt;b&gt;Proyecto de cliente, L&amp;D corporativo&lt;/b&gt; — rediseño de formación corporativa para Netex Learning (jun–sep 2025). Modelo de gobernanza humano + IA alineado al Art. 50 de la Ley de IA de la UE (Reglamento (UE) 2024/1689)." data-en="&lt;b&gt;Client project, corporate L&amp;D&lt;/b&gt; — corporate training redesign for Netex Learning (Jun–Sep 2025). Human + AI governance model aligned to EU AI Act Art. 50 (Regulation (EU) 2024/1689)."><b>Client project, corporate L&amp;D</b> — corporate training redesign for Netex Learning (Jun–Sep 2025). Human + AI governance model aligned to EU AI Act Art. 50 (Regulation (EU) 2024/1689).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <p class="entry-title"><span data-es="Docente universitaria, formación de formadores y redacción técnica/científica" data-en="University Lecturer, Train-the-Trainer &amp; Technical/Scientific Writing">University Lecturer, Train-the-Trainer &amp; Technical/Scientific Writing</span> — <span class="entry-org">Universidad de Oriente (UDO), Venezuela</span></p>
+        <span class="entry-date">2007 – 2012</span>
+      </div>
+      <ul><li data-es="Formé a profesionales no docentes como profesorado universitario (formación de formadores). Redacté y revisé contenido técnico y científico en inglés para revistas de alto impacto. Mencionada en los agradecimientos de Sotelo-Casas et al. (2019), Estuarine, Coastal and Shelf Science (Elsevier)." data-en="Trained non-education professionals as university teachers (train-the-trainer). Wrote and reviewed technical and scientific content in English for high-impact journals. Acknowledged in Sotelo-Casas et al. (2019), Estuarine, Coastal and Shelf Science (Elsevier).">Trained non-education professionals as university teachers (train-the-trainer). Wrote and reviewed technical and scientific content in English for high-impact journals. Acknowledged in Sotelo-Casas et al. (2019), Estuarine, Coastal and Shelf Science (Elsevier).</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Formación" data-en="Education">Education</h2>
+    <div class="block">
+      <p class="block-title" data-es="Doctorado en Lenguas, Literaturas y Culturas y sus Aplicaciones (en curso)" data-en="PhD, Languages, Literatures and Cultures and their Applications (in progress)">PhD, Languages, Literatures and Cultures and their Applications (in progress)</p>
+      <p class="block-sub" data-es="Universitat Politècnica de València (UPV) · inscrita 2026–2027. Investigación sobre el uso responsable de la IA en el aprendizaje." data-en="Universitat Politècnica de València (UPV) · enrolled 2026–2027. Research on responsible AI use in learning.">Universitat Politècnica de València (UPV) · enrolled 2026–2027. Research on responsible AI use in learning.</p>
+    </div>
+    <div class="block">
+      <p class="block-title" data-es="Máster en Lenguas y Tecnología, especialidad Didáctica · Nota media 9,53/10" data-en="Master's in Languages and Technology, Didactics · GPA 9.53/10">Master's in Languages and Technology, Didactics · GPA 9.53/10</p>
+      <p class="block-sub" data-es="UPV · sept 2025–jul 2026 · TFM calificado 10/10." data-en="UPV · Sept 2025–Jul 2026 · Thesis graded 10/10.">UPV · Sept 2025–Jul 2026 · Thesis graded 10/10.</p>
+    </div>
+    <div class="block">
+      <p class="block-title" data-es="Licenciatura en Educación · Summa Cum Laude" data-en="Licenciatura en Educación (Bachelor's in Education) · Summa Cum Laude">Licenciatura en Educación (Bachelor's in Education) · Summa Cum Laude</p>
+      <p class="block-sub" data-es="Universidad de Los Andes (ULA), Táchira, Venezuela · 1999–2004 · homologada en España por el Ministerio de Universidades (2018–2020)." data-en="Universidad de Los Andes (ULA), Táchira, Venezuela · 1999–2004 · recognised in Spain by the Ministerio de Universidades (2018–2020).">Universidad de Los Andes (ULA), Táchira, Venezuela · 1999–2004 · recognised in Spain by the Ministerio de Universidades (2018–2020).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Certificaciones" data-en="Certifications">Certifications</h2>
+    <div class="cols2">
+      <div>
+        <p class="cat" data-es="Diseño instruccional y autoría" data-en="Instructional design &amp; authoring">Instructional design &amp; authoring</p>
+        <ul>
+          <li data-es="Articulate 360: Storyline y Rise — 2026" data-en="Articulate 360: Storyline &amp; Rise — 2026">Articulate 360: Storyline &amp; Rise — 2026</li>
+          <li data-es="Instructional Design Fundamentals — Cambridge, 2025" data-en="Instructional Design Fundamentals — Cambridge, 2025">Instructional Design Fundamentals — Cambridge, 2025</li>
+          <li data-es="Course Planning and Pedagogy — UC Irvine, 2025" data-en="Course Planning and Pedagogy — UC Irvine, 2025">Course Planning and Pedagogy — UC Irvine, 2025</li>
+          <li data-es="Contenido digital, mobile learning y gamificación — SEPE, 2024" data-en="Digital Content, Mobile Learning &amp; Gamification — SEPE, 2024">Digital Content, Mobile Learning &amp; Gamification — SEPE, 2024</li>
+        </ul>
+      </div>
+      <div>
+        <p class="cat" data-es="IA y tecnología" data-en="AI &amp; technology">AI &amp; technology</p>
+        <ul>
+          <li data-es="Introduction to Gemini for Education — Google, 2026" data-en="Introduction to Gemini for Education — Google, 2026">Introduction to Gemini for Education — Google, 2026</li>
+          <li data-es="Escribe de forma eficaz utilizando la IA — UPV, 2026" data-en="Effective Writing with AI — UPV, 2026">Effective Writing with AI — UPV, 2026</li>
+          <li data-es="Administración de LMS (Chamilo) — desde 2019" data-en="LMS administration (Chamilo) — since 2019">LMS administration (Chamilo) — since 2019</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-es="Aptitudes, herramientas e idiomas" data-en="Skills, tools &amp; languages">Skills, tools &amp; languages</h2>
+    <div class="skillgrid">
+      <div>
+        <p class="cat" data-es="Diseño de aprendizaje" data-en="Learning design">Learning design</p>
+        <p data-es="ADDIE · SAM · Agile · diseño inverso · gamificación · microlearning · escenarios · análisis de puesto y tarea (DIF) · objetivos (Bloom/Mager) · vILT · CBT · performance support · evaluación y feedback" data-en="ADDIE · SAM · Agile · backward design · gamification · micro-learning · scenarios · job/task analysis (DIF) · objectives (Bloom/Mager) · vILT · CBT · performance support · assessment &amp; feedback">ADDIE · SAM · Agile · backward design · gamification · micro-learning · scenarios · job/task analysis (DIF) · objectives (Bloom/Mager) · vILT · CBT · performance support · assessment &amp; feedback</p>
+        <p class="cat" data-es="IA en formación" data-en="AI in training">AI in training</p>
+        <p data-es="Tutores de IA gobernados · diseño de agentes y prompts · salvaguardas · evaluación con persona en el circuito · Ley de IA de la UE (Art. 50)" data-en="Governed AI tutors · agent &amp; prompt design · guardrails · human-in-the-loop assessment · EU AI Act (Art. 50)">Governed AI tutors · agent &amp; prompt design · guardrails · human-in-the-loop assessment · EU AI Act (Art. 50)</p>
+      </div>
+      <div>
+        <p class="cat" data-es="Datos de aprendizaje" data-en="Learning data">Learning data</p>
+        <p data-es="xAPI (Experience API) · SCORM 2004 · cmi5 · LRS · analítica de aprendizaje · Kirkpatrick N1–N4 · trazas de evidencia · diseño auditable" data-en="xAPI (Experience API) · SCORM 2004 · cmi5 · LRS · learning analytics · Kirkpatrick L1–L4 · evidence trails · audit-ready design">xAPI (Experience API) · SCORM 2004 · cmi5 · LRS · learning analytics · Kirkpatrick L1–L4 · evidence trails · audit-ready design</p>
+        <p class="cat" data-es="Herramientas y accesibilidad" data-en="Tools &amp; accessibility">Tools &amp; accessibility</p>
+        <p data-es="Articulate 360 (Storyline, Rise) · 3D/WebGL · Synthesia · Canva · Moodle · Canvas LMS · Chamilo (admin.) · Google Workspace · Microsoft Office · GitHub · WCAG 2.1/2.2 AA · DUA" data-en="Articulate 360 (Storyline, Rise) · 3D/WebGL · Synthesia · Canva · Moodle · Canvas LMS · Chamilo (admin) · Google Workspace · Microsoft Office · GitHub · WCAG 2.1/2.2 AA · UDL">Articulate 360 (Storyline, Rise) · 3D/WebGL · Synthesia · Canva · Moodle · Canvas LMS · Chamilo (admin) · Google Workspace · Microsoft Office · GitHub · WCAG 2.1/2.2 AA · UDL</p>
+      </div>
+    </div>
+    <div class="chips" style="margin-top:14px">
+      <span class="chip chip-lang" data-es="Español — lengua materna" data-en="Spanish — native">Spanish — native</span>
+      <span class="chip chip-lang" data-es="Inglés — C1" data-en="English — C1">English — C1</span>
+    </div>
+  </section>
+
+  <footer>
+    <span data-es="Diseñadora Instruccional Senior" data-en="Senior Instructional Designer">Senior Instructional Designer</span>
+    <span>© Ana Eslava-Graterol · Ocean Ink</span>
+  </footer>
+
+</div>
+<script>
+function applyLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-'+l+']').forEach(function(el){
+    el.innerHTML = el.getAttribute('data-'+l);
+  });
+  document.getElementById('btn-es').setAttribute('aria-pressed', l==='es');
+  document.getElementById('btn-en').setAttribute('aria-pressed', l==='en');
+  try{localStorage.setItem('cv-lang', l);}catch(e){}
+}
+function setLang(l){ applyLang(l); }
+function toggleTheme(){
+  var r = document.documentElement;
+  var cur = r.getAttribute('data-theme');
+  var next = cur === 'dark' ? 'light' : 'dark';
+  r.setAttribute('data-theme', next);
+  document.getElementById('themeicon').textContent = next === 'dark' ? '☀' : '☾';
+  var lab = document.querySelector('#themebtn [data-es]');
+  if(next==='dark'){ lab.setAttribute('data-es','Claro'); lab.setAttribute('data-en','Light'); }
+  else { lab.setAttribute('data-es','Oscuro'); lab.setAttribute('data-en','Dark'); }
+  lab.textContent = lab.getAttribute('data-'+document.documentElement.lang);
+  try{localStorage.setItem('cv-theme', next);}catch(e){}
+}
+(function(){
+  var l='es'; try{ l = localStorage.getItem('cv-lang') || 'es'; }catch(e){}
+  var t=null; try{ t = localStorage.getItem('cv-theme'); }catch(e){}
+  if(t){ document.documentElement.setAttribute('data-theme', t);
+    document.getElementById('themeicon').textContent = t==='dark'?'☀':'☾'; }
+  applyLang(l);
+})();
+</script>
+</body>
+</html>
