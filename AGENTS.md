@@ -44,7 +44,7 @@ Commit as **KnowledgeCrafterEduTech** with `283953827+KnowledgeCrafterEduTech@us
 ## GitHub identity — who signs what (Ana Eslava-Graterol, 30 Nov 2026)
 
 - **ProfeAnaEslavaEdTech is a GitHub organization.** It owns the repositories, and GitHub Pages publishes them at `profeanaeslavaedtech.github.io`.
-- **Ana's personal GitHub account is KnowledgeCrafterEduTech,** a member of that organization. An organization cannot open pull requests or issues, so everything filed or signed on GitHub goes from KnowledgeCrafterEduTech: commits, pull requests, issues, reviews, comments, forks, and the `w3id.org/mllde` registration (a pull request to `perma-id/w3id.org`: [#7352](https://github.com/perma-id/w3id.org/pull/7352), opened on 30 Nov 2026 and pending acceptance; until it merges, write "requested", never "registered").
+- **Ana's personal GitHub account is KnowledgeCrafterEduTech,** a member of that organization. An organization cannot open pull requests or issues, so everything filed or signed on GitHub goes from KnowledgeCrafterEduTech: commits, pull requests, issues, reviews, comments, forks, and the `w3id.org/mllde` registration (a pull request to `perma-id/w3id.org`: [#7352](https://github.com/perma-id/w3id.org/pull/7352), opened on 30 Nov 2026 and accepted on 1 Dec 2026, commit `af39e0a`; write "registered" / «registrado» from that date).
 - **Any "maintainer", "GitHub username" or contact field** names KnowledgeCrafterEduTech, with the organization alongside: "GitHub username: KnowledgeCrafterEduTech · Organization: ProfeAnaEslavaEdTech".
 - **Never present the organization as a person,** and never file anything on GitHub from another account without Ana's go-ahead.
 
@@ -95,6 +95,12 @@ How agents working for Ana apply it:
 - **MLLDE is mobile-first, not mobile native.** Mobile-first is about design: lessons, interface and interaction conceived from the start for the phone and for a learner who practises outside the classroom. Mobile native is about technology (an app installed from the store). MLLDE is applied as a progressive web app (PWA).
 - **SLA (second language acquisition) is the research field, not a teaching method.** MLLDE does not replace the formal teaching of ESP (English for specific purposes) in engineering schools and multidisciplinary universities: it extends it beyond the classroom.
 - Both terms are in the MLLDE glossary (`mllde-xapi/tk-coachai-mllde.html#g-mobile-first` and `#g-sla`); write them for a reader who is a linguist, not a technician.
+
+## Scope of MLLDE: mobile-first language learning design (Ana Eslava-Graterol, 30 Nov 2026)
+
+- **MLLDE is only for language learning.** It is anchored in the CEFR (Common European Framework of Reference for Languages) and can be applied to any language the CEFR describes. It is not a model for other kinds of learning.
+- **It is not a classroom model.** Write "mobile-first language learning design" / «diseño mobile-first del aprendizaje de lenguas», never "AI governance in the classroom" or «en el aula». "Outside the classroom" / «fuera del aula» stays where it says that the learner practises beyond class.
+- **Ricardo Casañ-Pitarch's contribution is "task automation with AI"** / «automatización de tareas con IA», adapted to each learner and held by a harness.
 
 ## Nothing unfinished goes to a client (Ana Eslava-Graterol, 26 Nov 2026)
 
