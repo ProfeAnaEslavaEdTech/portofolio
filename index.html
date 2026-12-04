@@ -156,6 +156,14 @@ main{padding:16px 0 10px;flex:1 0 auto}
 .case a.open.ghost:hover{filter:none;background:color-mix(in srgb,var(--cline) 10%,var(--surface))}
 .case .cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;align-self:stretch}
 .case .cta-row a.open{margin-top:0;align-self:auto;flex:1 1 160px;justify-content:center}
+/* collapsible case: open on desktop, closed-with-teaser on mobile (set in @media max-width:520px) */
+.case-head{display:flex;align-items:flex-start;gap:10px;cursor:default}
+.case-htext{flex:1;min-width:0}
+.case-htext h4{margin-bottom:0}
+.case-chev{display:none;font-size:15px;color:var(--muted);flex-shrink:0;align-self:center;transition:transform .2s}
+.case-teaser{display:none;font-size:12px;color:var(--muted);line-height:1.35;margin:8px 0 0;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.case-body{display:flex;flex-direction:column;flex:1;margin-top:12px}
+.case-head:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:8px}
 
 /* ===== ID MODEL CARDS ===== */
 .id-section{margin:0 0 32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
@@ -214,6 +222,12 @@ footer.band p.ai b{font-weight:700}
   .head{padding:26px 0 4px}
   .about-panel{padding:18px 16px}
   .case a.open{align-self:stretch;width:100%;justify-content:center}
+  /* UX rule: on mobile, case cards start CLOSED with minimal text; tap to expand */
+  .case-head{cursor:pointer}
+  .case-chev{display:block}
+  .case[data-open="true"] .case-chev{transform:rotate(180deg)}
+  .case[data-open="false"] .case-teaser{display:-webkit-box}
+  .case[data-open="false"] .case-body{display:none}
   .work .btn-primary,.work .btn-ghost{flex:1 1 auto;text-align:center;justify-content:center}
   .featured-band{flex-direction:column;gap:4px}
   .featured-band .fb-label{padding-top:0}
@@ -538,7 +552,24 @@ function select(k){
       ? '<a class="open ghost" data-kind="open" data-case="'+esc(title)+'" href="'+c.link2+'" target="_blank" rel="noopener">'+esc(LC(c,'cta2'))+'</a>'
       : '';
     var ctaBlock= cta2 ? '<div class="cta-row">'+cta+cta2+'</div>' : cta;
-    el.innerHTML='<div class="status">'+esc(LC(c,'s'))+'</div><h4>'+esc(LC(c,'t'))+'</h4><ul class="addie-mini">'+rows+'</ul>'+mnote+pm+ctaBlock;
+    el.setAttribute('data-open','false');
+    el.innerHTML=
+      '<div class="case-head" role="button" tabindex="0" aria-expanded="false">'
+        +'<div class="case-htext"><div class="status">'+esc(LC(c,'s'))+'</div>'
+        +'<h4>'+esc(LC(c,'t'))+'</h4>'
+        +'<p class="case-teaser">'+esc(LC(c,'A'))+'</p></div>'
+        +'<span class="case-chev" aria-hidden="true">▾</span>'
+      +'</div>'
+      +'<div class="case-body"><ul class="addie-mini">'+rows+'</ul>'+mnote+pm+ctaBlock+'</div>';
+    (function(card){
+      var head=card.querySelector('.case-head');
+      function tog(){ if(window.matchMedia('(min-width:521px)').matches)return;
+        var op=card.getAttribute('data-open')==='true';
+        card.setAttribute('data-open',op?'false':'true');
+        head.setAttribute('aria-expanded',op?'false':'true'); }
+      head.addEventListener('click',tog);
+      head.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}});
+    })(el);
     cases.appendChild(el);
   });
   setTimeout(function(){ pH.scrollIntoView({behavior:'smooth',block:'start'}); }, 30);
