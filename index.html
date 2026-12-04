@@ -147,6 +147,8 @@ main{padding:16px 0 10px;flex:1 0 auto}
 .addie-mini .k{flex:0 0 18px;height:18px;border-radius:5px;background:var(--cfill);color:#fff;font:800 10px/18px var(--fb);text-align:center}
 .case .pm{font-size:10.5px;color:var(--muted);border-left:2px solid var(--cline);padding-left:9px;margin:0 0 12px;line-height:1.4}
 .case .pm b{color:var(--accent-text);font-weight:700}
+.case .method{font-size:11px;color:var(--ink);background:var(--cfill);background:color-mix(in srgb,var(--cfill) 7%,transparent);border-left:2px solid var(--cfill);padding:8px 10px;border-radius:0 6px 6px 0;margin:0 0 12px;line-height:1.45}
+.case .method b{color:var(--accent-text);font-weight:700}
 .case a.open{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;align-self:flex-start;font:700 13px var(--fb);color:#fff;background:var(--cfill);border-radius:999px;padding:10px 18px;text-decoration:none;transition:filter .15s,background .15s}
 .case a.open:hover{filter:brightness(.92)}
 .case a.open:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
@@ -416,7 +418,9 @@ var DATA={
     Dv:"Storyline + Rise; incident scenario; AI-avatar intro",Dv_es:"Storyline + Rise; escenario de incidente; intro con avatar IA",I:"SCORM 2004 / cmi5 / xAPI; LMS-ready; EN/ES",I_es:"SCORM 2004 / cmi5 / xAPI; listo para LMS; EN/ES",E:"Kirkpatrick L1–L4; L4 = incident rate; 100% mastery gate",E_es:"Kirkpatrick L1–L4; L4 = tasa de incidentes; gate de dominio 100%"},
    {t:"Medical-device training lab",t_es:"Lab de formación de dispositivos médicos", s:"Published",s_es:"Publicado", link:"sop-100ax-paso5/",
     A:"Regulated med-device task scenario — single-layer blocking stitch (SOP-100-AX)",A_es:"Escenario de tarea de dispositivo regulado — puntada de bloqueo en una sola capa (SOP-100-AX)",D:"Objective-led 3D (WebGL) practice simulator; zero-error mastery gate",D_es:"Simulador 3D (WebGL) de práctica por objetivos; compuerta de dominio a cero errores",
-    Dv:"Real-time 3D: hand-held needle, depth control; single-layer stitch; Layer-2 full-screen alert",Dv_es:"3D en tiempo real: aguja en mano, control de profundidad; puntada en una sola capa; alerta a pantalla completa de Capa 2",I:"Self-contained HTML5; SCORM 1.2 / xAPI; Rise & Canva embed",I_es:"HTML5 autocontenido; SCORM 1.2 / xAPI; incrustable en Rise y Canva",E:"Zero-error mastery; xAPI/CSV + report; Kirkpatrick L1–L4",E_es:"Dominio a cero errores; xAPI/CSV + informe; Kirkpatrick L1–L4"}
+    Dv:"Real-time 3D: hand-held needle, depth control; single-layer stitch; Layer-2 full-screen alert",Dv_es:"3D en tiempo real: aguja en mano, control de profundidad; puntada en una sola capa; alerta a pantalla completa de Capa 2",I:"Self-contained HTML5; SCORM 1.2 / xAPI; Rise & Canva embed",I_es:"HTML5 autocontenido; SCORM 1.2 / xAPI; incrustable en Rise y Canva",E:"Zero-error mastery; xAPI/CSV + report; Kirkpatrick L1–L4",E_es:"Dominio a cero errores; xAPI/CSV + informe; Kirkpatrick L1–L4",
+    method:"ADDIE frames the project. Inside the Design phase, Training Within Industry (TWI) — its three J-programs: Job Instruction (JI), Job Methods (JM), Job Relations (JR) — drives the on-the-job method. To assess Kirkpatrick L2 off the line, the design turns TWI's Job-Instruction try-out into this 3D simulator: the operator proves the decision and sequence (single layer, count 5 loops, depth control) before the hand skill itself is verified at L3 on the real line. Flow: the model → the SOP-100-AX task → the simulator.",
+    method_es:"ADDIE enmarca el proyecto. Dentro de la fase de Diseño, el Training Within Industry (TWI) —sus tres programas J: Job Instruction (JI), Job Methods (JM) y Job Relations (JR)— guía el método en el puesto. Para evaluar el Kirkpatrick L2 fuera de la línea, el diseño convierte el ensayo del Job Instruction del TWI en este simulador 3D: el operario demuestra la decisión y la secuencia (una sola capa, contar 5 bucles, control de profundidad) antes de verificar la destreza manual en sí en el L3, en la línea real. Secuencia: el modelo → la tarea SOP-100-AX → el simulador."}
  ]},
  corp:{name:"Corporate / Technical",name_es:"Corporativo / Técnico", pain:`"Scattered content, weak LMS data, no shared standard across teams."`,pain_es:`"Contenido disperso, datos del LMS débiles, sin estándar común entre equipos."`, cases:[
    {t:"L&D Bootcamp — 20-module interview-ready curriculum",t_es:"L&D Bootcamp — 20 módulos listos para la entrevista", s:"Published · 20 tracks",s_es:"Publicado · 20 módulos",link:"https://profeanaeslavaedtech.github.io/bootcampLearningArchitech/",
@@ -485,8 +489,8 @@ var DATA={
  ]}
 };
 var ORDER=[["reg","Regulated / MedTech","Regulado / MedTech"],["corp","Corporate / Technical","Corporativo / Técnico"],["acad","Academia / Languages","Academia / Idiomas"],["res","Research & Method","Investigación y Método"],["ai","Responsible AI & Agentic Systems","IA Responsable y Sistemas Agénticos"]];
-var T={en:{branch:"Branch",choose:"Choose a sector to begin",intro:"Select a sector above. Each one opens its real cases — and the exact A·D·D·I·E steps behind each.",suffix:" — real cases where ADDIE was applied",open:"Open case → (opens in a new tab)",request:"On request →",nolink:"Shown on request (private / in development)",dlabel:"Delivery:",delivery:"SAM — a scoped 2–3 month cycle; a minimum viable product first, then improved with tester feedback and audits."},
-        es:{branch:"Rama",choose:"Elige un sector para empezar",intro:"Elige un sector arriba. Cada uno abre sus casos reales — y los pasos A·D·D·I·E detrás de cada uno.",suffix:" — casos reales donde se aplicó ADDIE",open:"Abrir caso → (abre en pestaña nueva)",request:"Bajo petición →",nolink:"Bajo petición (privado / en desarrollo)",dlabel:"Entrega:",delivery:"SAM — ciclo acotado de 2–3 meses; primero un producto mínimo viable, luego mejoras con feedback de testers y auditorías."}};
+var T={en:{branch:"Branch",choose:"Choose a sector to begin",intro:"Select a sector above. Each one opens its real cases — and the exact A·D·D·I·E steps behind each.",suffix:" — real cases where ADDIE was applied",open:"Open case → (opens in a new tab)",request:"On request →",nolink:"Shown on request (private / in development)",mlabel:"Method (ADDIE × TWI):",dlabel:"Delivery:",delivery:"SAM — a scoped 2–3 month cycle; a minimum viable product first, then improved with tester feedback and audits."},
+        es:{branch:"Rama",choose:"Elige un sector para empezar",intro:"Elige un sector arriba. Cada uno abre sus casos reales — y los pasos A·D·D·I·E detrás de cada uno.",suffix:" — casos reales donde se aplicó ADDIE",open:"Abrir caso → (abre en pestaña nueva)",request:"Bajo petición →",nolink:"Bajo petición (privado / en desarrollo)",mlabel:"Método (ADDIE × TWI):",dlabel:"Entrega:",delivery:"SAM — ciclo acotado de 2–3 meses; primero un producto mínimo viable, luego mejoras con feedback de testers y auditorías."}};
 var root=document.documentElement;
 var lang=root.getAttribute('data-lang')||'en';
 var sec=document.getElementById('sectors'),cases=document.getElementById('cases'),pH=document.getElementById('panelHead'),pS=document.getElementById('panelSub');
@@ -522,12 +526,13 @@ function select(k){
     var el=document.createElement('article');el.className='case';
     var rows=[['A',LC(c,'A')],['D',LC(c,'D')],['D',LC(c,'Dv')],['I',LC(c,'I')],['E',LC(c,'E')]].map(function(r){
       return '<li><span class="k">'+r[0]+'</span><span>'+esc(r[1])+'</span></li>';}).join('');
+    var mnote=LC(c,'method')?'<p class="method"><b>'+T[lang].mlabel+'</b> '+esc(LC(c,'method'))+'</p>':'';
     var pm='<p class="pm"><b>'+T[lang].dlabel+'</b> '+esc(T[lang].delivery)+'</p>';
     var title=LC(c,'t');
     var cta= c.link
       ? '<a class="open" data-kind="open" data-case="'+esc(title)+'" href="'+c.link+'" target="_blank" rel="noopener">'+T[lang].open+'</a>'
       : '<a class="open ghost" data-kind="request" data-case="'+esc(title)+'" href="mailto:profeanaeslava@gmail.com?subject='+encodeURIComponent((lang==='es'?'Solicitud de caso: ':'Case request: ')+title)+'">'+T[lang].request+'</a>';
-    el.innerHTML='<div class="status">'+esc(LC(c,'s'))+'</div><h4>'+esc(LC(c,'t'))+'</h4><ul class="addie-mini">'+rows+'</ul>'+pm+cta;
+    el.innerHTML='<div class="status">'+esc(LC(c,'s'))+'</div><h4>'+esc(LC(c,'t'))+'</h4><ul class="addie-mini">'+rows+'</ul>'+mnote+pm+cta;
     cases.appendChild(el);
   });
   setTimeout(function(){ pH.scrollIntoView({behavior:'smooth',block:'start'}); }, 30);
