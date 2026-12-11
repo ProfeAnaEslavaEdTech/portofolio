@@ -18,14 +18,16 @@ Fuente: análisis del resumen y del índice hecho por otro chat de Claude.
 - **Marco y método:** ciberpragmática, análisis de la conversación y modelo Val.Es.Co. (unidades: intervención, turno, intercambio, diálogo). Corpus propio de partidas reales, transcrito.
 - **Relevancia para el capítulo:** baja en el tema y en la tradición, porque es lingüística del discurso, no aprendizaje de lenguas. Aporta dos ganchos opcionales para la discusión: el sistema como participante en la interacción (el agente de voz) y la descripción de la interacción a partir de un corpus (las sentencias xAPI como registro de la interacción). Se usan solo si el capítulo los necesita.
 
-## Vol. 3. *Digital Language Learning: New Approaches and Methods* (eds. Belda-Medina, Holgado-Sáez y Gutiérrez-Artacho)
-Fuente: análisis del índice hecho por otro chat de Claude sobre la página del editor. Los métodos están inferidos de los títulos y no se han comprobado con los textos.
-- **Año:** el otro chat dice 2024 y el catálogo de Peter Lang de 2025 dice 2025. Hay que comprobarlo antes de citarlo.
-- **Extensión:** 264 páginas y 13 capítulos, unas 20 por capítulo. Financiado por un proyecto de la Generalitat Valenciana sobre realidad aumentada.
+## Vol. 3. *Digital Language Learning: New Approaches and Methods* (eds. Belda-Medina, Holgado-Sáez y Gutiérrez-Artacho, 2024)
+**Comprobado en la ficha y la página de créditos que pegó Ana:** © 2024 (con esto queda resuelta la duda entre 2024 y 2025); DOI 10.3726/b21639; ISBN 978-3-631-91546-2 (impreso), 978-3-631-91564-6 (PDF); 264 páginas; revisado por pares; financiado por la Generalitat Valenciana, proyecto EDUC-AR (CIAICO/2022/079). No es de acceso abierto.
+**Dato clave:** según la nota «About the editors», Jose Belda-Medina dirige el grupo de investigación Digital Language Learning (DL2). Es el grupo que organiza el taller del que sale nuestro volumen, y este libro lleva su nombre.
+**Cap. 9, comprobado en el índice:** Ricardo Casañ Pitarch (así, sin guion), ‘Pyramid of Game Elements: A Review of the State-of-the-Art’. Las páginas siguen pendientes (una fuente web da la p. 167 como inicio).
+**Cap. 7:** María de los Ángeles Gómez González (miembro del comité editorial de la serie), ‘What Apps? Evaluating Current Applications for Learning English Pronunciation in the Spanish context’. Sirve para la sección de pronunciación.
+**Cap. 6:** Sandra Abad-Bataller, materiales de ESP de turismo generados con IA frente a materiales hechos por personas.
 - **Temas:** realidad aumentada (caps. 1 y 2); gamificación (caps. 4, 9 y 13); apps y herramientas (cap. 3, buscador de corpus paralelo; cap. 7, apps de pronunciación en España; cap. 8, Duolingo); enseñanza en línea e híbrida (caps. 5, 11 y 12); contenidos multimodales y generados con IA (cap. 6, materiales de ESP de turismo hechos con IA y por personas; cap. 10, narración digital).
 - **Métodos:** estudios de efecto, probablemente cuasiexperimentales; estudios de percepción; una revisión; desarrollo de una herramienta; propuestas didácticas sin datos de resultados.
 - **Relevancia para el capítulo:**
-  - **El cap. 9 es de Ricardo Casañ-Pitarch** (la pirámide de elementos de juego). El capítulo tiene así continuidad dentro de la serie: uno de los autores ya publicó en LIDA. Se cita como antecedente de Ricardo, sin convertir la pirámide en parte del modelo, porque MLLDE no la incluye.
+  - **El cap. 9 es de Ricardo Casañ Pitarch** (la pirámide de elementos de juego). El capítulo tiene así continuidad dentro de la serie: uno de los autores ya publicó en LIDA. Se cita como antecedente de Ricardo, sin convertir la pirámide en parte del modelo, porque MLLDE no la incluye.
   - El cap. 7 (apps de pronunciación) sirve para la sección de pronunciación. [Parcial: falta leerlo]
   - La IA generativa solo aparece en el cap. 6, y como fuente de materiales. No hay tutores LLM, ni datos de aprendizaje (xAPI), ni anclaje en el MCER, ni ECD.
 
