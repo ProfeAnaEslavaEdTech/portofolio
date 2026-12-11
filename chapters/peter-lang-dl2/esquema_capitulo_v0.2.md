@@ -2,11 +2,11 @@
 
 Sustituye a la v0.1. Sigue la línea coordinada de los dos autores: la charla DL2 (`DL2_2026_EN.pptx`) y el póster «Task Automation with an AI Voice Agent in ICALL: A CEFR-Anchored xAPI Profile at w3id.org/mllde» (`posters/cilidi-2027/`), que no se presenta en ningún congreso. Su título es el nombre de la línea común de Ricardo y Ana y se conserva tal cual.
 
-**Título provisional:** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Metrics
+**Título provisional:** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
 **Alcance (Ana, 11 dic. 2026):** todavía no se evalúa. Lo que existe son las IRI y las métricas del perfil xAPI para automatizar las tareas. La evaluación es el diseño que el modelo propone sobre ellas, en su siguiente ciclo SAM. El capítulo no afirma que se evalúe, y el título, el resumen y las palabras clave se ajustaron a ese alcance (aprobados por Ana el 11 dic. 2026).
 **Marco metodológico:** investigación en ciencia del diseño (design science research), con el evidence-centred design (ECD) para el paso de los descriptores a las fichas de evidencia, y evaluación ex ante del artefacto. Las referencias están por comprobar.
 **Sin el símbolo ≠ en el título ni en el texto:** los buscadores no lo leen (decisión de los autores, 11 dic. 2026). El título de la charla del 3 de diciembre se queda como se dio.
-**Palabras clave (EOI):** task automation; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
+**Palabras clave (EOI):** evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
 **Autores:** Ana Eslava-Graterol y Ricardo Casañ-Pitarch, Universitat Politècnica de València (UPV)
 **Aportación de cada autor:** Ricardo, la automatización de tareas con IA. Ana, las métricas y el perfil xAPI.
 **Volumen:** obra colectiva en la colección LIDA (Language in the Digital Age) de Peter Lang. El texto tiene que ser original e inédito, y no puede estar en evaluación en otra parte. Pasa revisión por pares.

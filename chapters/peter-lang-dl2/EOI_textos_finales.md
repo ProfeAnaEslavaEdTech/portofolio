@@ -1,4 +1,6 @@
-# Textos finales para el formulario de la EOI (aprobados por Ana el 11 de diciembre de 2026)
+# Textos finales para el formulario de la EOI
+
+Título y palabras clave: los que Ana pegó en la página 3 del formulario el 11 de diciembre de 2026. Resumen: versión revisada con el skill *editor*, pendiente de que Ana y Ricardo la aprueben.
 
 Sustituyen al título, al resumen y a las palabras clave de `EOI_Peter_Lang_DL2.md`, que se queda como se recibió.
 
@@ -11,12 +13,12 @@ Sustituyen al título, al resumen y a las palabras clave de `EOI_Peter_Lang_DL2.
 ## Página 3. Proposal
 **Provisional Title of the Book Chapter**
 
-Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Metrics
+Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
 
 **Keywords (3-5)**
 
-task automation; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
+evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
 
 ## Página 4. Abstract (si lo pide)
 
-Generative AI voice agents let learners practise speaking outside the classroom in open conversation, and they make it possible to automate practice tasks that once needed a teacher. Automation raises a design question: how can each task be recorded so that its evidence is open to audit and the level remains a human decision? This chapter presents MLLDE (Mobile Language Learning Design Environment), a mobile-first language learning design model. Following evidence-centred design, a language-acquisition specialist turned 382 CEFR (Common European Framework of Reference for Languages) can-do descriptors into evidence cards. The result is a CEFR-anchored xAPI (Experience API) profile of 166 identifiers, registered at w3id.org/mllde, which records each automated task as statements kept in a learning record store outside the app. The chapter shows how these metrics support task automation, and sets out the assessment design the model builds on them: an AI agent compares the learner's speech with the knowledge base, the engine (deterministic) calculates a band and a person accepts the level. It closes with the main limit, pronunciation, and the evidence still needed before it can be measured against the knowledge base without accent bias.
+Generative AI voice agents let learners practise speaking outside the classroom and can automate practice tasks that once needed a teacher. For language teachers this raises a practical question: what evidence does an automated task leave, and who decides what it means for the learner's level? This chapter proposes a design that keeps that decision with a person. Following evidence-centred design, 382 CEFR (Common European Framework of Reference for Languages) can-do descriptors were turned into evidence cards and then into CEFR-anchored speaking metrics, recorded as xAPI (Experience API) statements that teachers and researchers can inspect outside the app. The chapter shows how these metrics support task automation within MLLDE (Mobile Language Learning Design Environment), a mobile-first language learning design model. It then sets out the governance rule built on them: an AI agent compares, the engine (deterministic), a program that applies published rules the same way every time, calculates, and a person accepts the level. It closes with a validation plan and with pronunciation, which cannot yet be measured against the knowledge base without accent bias.

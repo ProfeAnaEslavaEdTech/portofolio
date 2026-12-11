@@ -2,8 +2,8 @@
 
 English version of `esquema_capitulo_v0.3.md`. Based on the analysis of the five LIDA (Language in the Digital Age) volumes in `analisis_volumenes_LIDA.md`.
 
-**Title (to be decided):** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
-**Keywords (to be decided):** evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
+**Title (as entered in the EOI form):** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
+**Keywords (as entered in the EOI form):** evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
 **Scope:** there is no assessment yet. The chapter presents a design of metrics for task automation and the plan to validate it. Assessment is the design the model proposes for its next SAM (successive approximation model) cycle.
 
 ## 1. How the chapter fits the series

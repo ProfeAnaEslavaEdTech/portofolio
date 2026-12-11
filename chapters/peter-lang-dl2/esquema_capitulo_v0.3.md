@@ -2,8 +2,8 @@
 
 Sustituye a la v0.2 si Ana y Ricardo la aprueban. Parte del análisis de los cinco volúmenes (`analisis_volumenes_LIDA.md`).
 
-**Título (pendiente de decisión):** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
-**Palabras clave (pendientes de decisión):** evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
+**Título (en el formulario de la EOI):** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
+**Palabras clave (en el formulario de la EOI):** evidence-centred design; Experience API (xAPI); Common European Framework of Reference for Languages (CEFR); AI governance; mobile-first language learning
 **Alcance:** todavía no se evalúa. El capítulo presenta un diseño de métricas para automatizar tareas y el plan para validarlo. La evaluación es el diseño que el modelo propone en su siguiente ciclo SAM.
 
 ## 1. Cómo encaja en el perfil de la serie
