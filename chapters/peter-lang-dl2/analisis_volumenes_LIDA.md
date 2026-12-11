@@ -12,8 +12,11 @@ Objetivo: ver qué tiene en cuenta la colección y qué sirve para el capítulo 
   - El cap. 1 sostiene que la persona traductora sigue siendo central, que el alumno confía en exceso en la máquina y que hace falta *machine translation literacy* (Bowker 2020). Es el mismo argumento que el de la persona en el loop, trasladado a la traducción. Sirve como paralelo en la introducción o la discusión, citado desde la propia colección. [Parcial: falta leerlo]
   - El cap. 5 muestra que la serie acepta capítulos que comparan la salida de sistemas automáticos sin datos de alumnos.
 
-## Vol. 2. Interacción en videojuegos MOBA (monografía, 2024)
-Pendiente: falta la ficha.
+## Vol. 2. *Comunicación en la arena digital: un análisis de la interacción en los videojuegos MOBA* (Sara Badia Climent, 2024; monografía, 276 p., en español; doi:10.3726/b21293)
+Fuente: análisis del resumen y del índice hecho por otro chat de Claude.
+- **Tema:** el discurso mediado por ordenador en los MOBA (Multiplayer Online Battle Arena), con *League of Legends* como caso. Defiende que es un género discursivo propio y propone una tipología.
+- **Marco y método:** ciberpragmática, análisis de la conversación y modelo Val.Es.Co. (unidades: intervención, turno, intercambio, diálogo). Corpus propio de partidas reales, transcrito.
+- **Relevancia para el capítulo:** baja en el tema y en la tradición, porque es lingüística del discurso, no aprendizaje de lenguas. Aporta dos ganchos opcionales para la discusión: el sistema como participante en la interacción (el agente de voz) y la descripción de la interacción a partir de un corpus (las sentencias xAPI como registro de la interacción). Se usan solo si el capítulo los necesita.
 
 ## Vol. 3. *Digital Language Learning: New Approaches and Methods* (eds. Belda-Medina, Holgado-Sáez y Gutiérrez-Artacho)
 Fuente: análisis del índice hecho por otro chat de Claude sobre la página del editor. Los métodos están inferidos de los títulos y no se han comprobado con los textos.
@@ -44,11 +47,12 @@ Fuente: análisis del resumen y del índice hecho por otro chat de Claude. No ha
 - **Huecos:** no hay ICALL como sistema, ni capa de datos de aprendizaje, ni anclaje en el MCER. La IA aparece como herramienta que se evalúa, no como componente diseñado. Los métodos de los caps. 7 a 13 están inferidos de los títulos.
 - **Relevancia:** el cap. 10 (Rallo Fabra, pronunciación digital) va a la sección de pronunciación. El cap. 2 (Almela y Ferre Fuertes, sesgo de veracidad de los LLM) va a la gobernanza. El cap. 1 es el precedente de un capítulo conceptual con análisis.
 
-## Patrones de la serie (vols. 1, 3, 4 y 5; el 2 es una monografía sobre videojuegos MOBA, poco relevante)
+## Patrones de la serie (los cinco volúmenes)
 1. Los volúmenes colectivos salen de congresos o proyectos de la Universidad de Alicante. El comité y los editores están muy presentes como autores: Calvo-Ferrer en el vol. 4, Ricardo Casañ-Pitarch en el vol. 3 y Carrió-Pastor en el vol. 5.
 2. Se aceptan capítulos sin datos de alumnos: ensayos, propuestas de instrumentos con plan de validación (vol. 4, cap. 3) y comparaciones de sistemas (vol. 1, cap. 5; vol. 4, cap. 13).
 3. El tema que lo atraviesa todo es que la máquina produce y la persona sigue siendo central. Es la tesis de nuestro capítulo.
 4. ChatGPT domina como objeto de estudio, casi siempre a través de la interfaz comercial. Registrar el modelo exacto y la fecha es buena práctica (vol. 4, cap. 13), y el registro de agentes de MLLDE ya lo hace.
-5. **Huecos comunes a toda la serie:** analítica de aprendizaje y xAPI, anclaje en el MCER, ECD, gobernanza de la IA y Ley de IA. El capítulo los cubre todos.
-6. La forma real no siempre sigue la guía (ortografía estadounidense en el vol. 1, coma serial en el vol. 5). Seguimos la guía.
-7. Las citas en el texto son autor-fecha. Es un argumento a favor de usar Harvard.
+5. La serie publica obras colectivas y monografías, en inglés y en español, desde el aprendizaje de lenguas hasta la traducción y el discurso digital.
+6. **Huecos comunes a toda la serie:** analítica de aprendizaje y xAPI, anclaje en el MCER, ECD, gobernanza de la IA y Ley de IA. El capítulo los cubre todos.
+7. La forma real no siempre sigue la guía (ortografía estadounidense en el vol. 1, coma serial en el vol. 5). Seguimos la guía.
+8. Las citas en el texto son autor-fecha. Es un argumento a favor de usar Harvard.
