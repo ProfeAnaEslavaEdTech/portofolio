@@ -1,6 +1,6 @@
 # Esquema del capítulo v0.2 — Peter Lang, colección LIDA
 
-Sustituye a la v0.1. Sigue la línea coordinada de los dos autores: la charla DL2 (`DL2_2026_EN.pptx`) y el póster «Task Automation with an AI Voice Agent in ICALL» (`posters/cilidi-2027/`), que no se presenta en ningún congreso.
+Sustituye a la v0.1. Sigue la línea coordinada de los dos autores: la charla DL2 (`DL2_2026_EN.pptx`) y el póster «Task Automation with an AI Voice Agent in ICALL: A CEFR-Anchored xAPI Profile at w3id.org/mllde» (`posters/cilidi-2027/`), que no se presenta en ningún congreso. Su título es el nombre de la línea común de Ricardo y Ana y se conserva tal cual.
 
 **Título provisional:** Measure, Not Decide: Auditable CEFR-Anchored Speaking Assessment with xAPI and a Human in the Loop
 **Sin el símbolo ≠ en el título ni en el texto:** los buscadores no lo leen (decisión de los autores, 11 dic. 2026). El título de la charla del 3 de diciembre se queda como se dio.
