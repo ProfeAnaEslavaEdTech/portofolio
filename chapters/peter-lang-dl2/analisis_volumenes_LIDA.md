@@ -15,20 +15,40 @@ Objetivo: ver qué tiene en cuenta la colección y qué sirve para el capítulo 
 ## Vol. 2. Interacción en videojuegos MOBA (monografía, 2024)
 Pendiente: falta la ficha.
 
-## Vol. 3. *Digital Language Learning: New Approaches and Methods* (eds. Belda-Medina, Holgado-Sáez y Gutiérrez-Artacho, 2025)
-Pendiente: falta la ficha con el índice. Es el más cercano a nuestro tema.
+## Vol. 3. *Digital Language Learning: New Approaches and Methods* (eds. Belda-Medina, Holgado-Sáez y Gutiérrez-Artacho)
+Fuente: análisis del índice hecho por otro chat de Claude sobre la página del editor. Los métodos están inferidos de los títulos y no se han comprobado con los textos.
+- **Año:** el otro chat dice 2024 y el catálogo de Peter Lang de 2025 dice 2025. Hay que comprobarlo antes de citarlo.
+- **Extensión:** 264 páginas y 13 capítulos, unas 20 por capítulo. Financiado por un proyecto de la Generalitat Valenciana sobre realidad aumentada.
+- **Temas:** realidad aumentada (caps. 1 y 2); gamificación (caps. 4, 9 y 13); apps y herramientas (cap. 3, buscador de corpus paralelo; cap. 7, apps de pronunciación en España; cap. 8, Duolingo); enseñanza en línea e híbrida (caps. 5, 11 y 12); contenidos multimodales y generados con IA (cap. 6, materiales de ESP de turismo hechos con IA y por personas; cap. 10, narración digital).
+- **Métodos:** estudios de efecto, probablemente cuasiexperimentales; estudios de percepción; una revisión; desarrollo de una herramienta; propuestas didácticas sin datos de resultados.
+- **Relevancia para el capítulo:**
+  - **El cap. 9 es de Ricardo Casañ-Pitarch** (la pirámide de elementos de juego). El capítulo tiene así continuidad dentro de la serie: uno de los autores ya publicó en LIDA. Se cita como antecedente de Ricardo, sin convertir la pirámide en parte del modelo, porque MLLDE no la incluye.
+  - El cap. 7 (apps de pronunciación) sirve para la sección de pronunciación. [Parcial: falta leerlo]
+  - La IA generativa solo aparece en el cap. 6, y como fuente de materiales. No hay tutores LLM, ni datos de aprendizaje (xAPI), ni anclaje en el MCER, ni ECD.
 
-## Vol. 4. Interfaces digitales y traducción (obra colectiva, 2026)
-Pendiente: falta la ficha.
+## Vol. 4. *Interfaces digitales y traducción: prácticas, enfoques y desafíos contemporáneos* (eds. Chelo Vargas-Sierra y Mary Ann Monteagudo Medina, 2026; acceso abierto, CC BY)
+Fuente: análisis del resumen y del índice hecho por otro chat de Claude. No ha leído los capítulos.
+- **Tesis de los editores:** la traducción está «entre la automatización y la mediación experta». El enfoque no es tecnocéntrico: la traducción es una práctica situada.
+- **Extensión:** 15 capítulos, 10 en español y 5 en inglés.
+- **Temas:** identidad profesional; formación de traductores; simplificación y accesibilidad cognitiva (lenguaje claro y lectura fácil con LLM); posedición y experiencia de usuario; terminología; traducción jurídica; política lingüística y audiodescripción.
+- **Métodos:** ensayos; estudios de aula; **construcción de instrumentos** (cap. 3, escala PAATS, de Calvo-Ferrer, editor de la serie, y Muñoz-Villena, con un plan de análisis y todavía sin validar; cap. 8, cuestionario de experiencia de usuario); experimentos con LLM (cap. 7, consistencia de ChatGPT-4 en lectura fácil; cap. 9, herramientas con y sin revisión humana); comparación de salidas de traducción automática con la fecha registrada (cap. 13).
+- **Relevancia para el capítulo:**
+  - El marco «no tecnocéntrico, práctica situada, mediación experta» encaja con la tesis de que la IA automatiza y una persona decide.
+  - **El cap. 3 es el precedente más cercano de método:** un instrumento propuesto, con su plan de validación, publicado sin datos. Es lo mismo que haría nuestro capítulo con las métricas. Además es del editor de la serie.
+  - El cap. 7 (variabilidad de las salidas del LLM) sostiene que el rol lo fija el código y no los parámetros del modelo (prueba de estabilidad).
+  - No hay analítica de aprendizaje, ni anclaje en el MCER, ni Ley de IA.
 
 ## Vol. 5. *Transforming Language Learning and Communication Across Multilingual and Digital Contexts* (eds. Amengual-Pizarro, Calvo-Benzies y Jacob, 2026)
 - **Extensión:** 406 páginas y 13 capítulos, unas 28 por capítulo. Figuras en color y en blanco y negro, 54 tablas.
 - **Tipos de capítulo:** experimentales, con eye-tracking, de corpus, conceptuales con análisis de artefactos (cap. 1) y de estado de la cuestión (cap. 10). El prefacio habla de «empirical findings and critical reflections».
+- **Huecos:** no hay ICALL como sistema, ni capa de datos de aprendizaje, ni anclaje en el MCER. La IA aparece como herramienta que se evalúa, no como componente diseñado. Los métodos de los caps. 7 a 13 están inferidos de los títulos.
 - **Relevancia:** el cap. 10 (Rallo Fabra, pronunciación digital) va a la sección de pronunciación. El cap. 2 (Almela y Ferre Fuertes, sesgo de veracidad de los LLM) va a la gobernanza. El cap. 1 es el precedente de un capítulo conceptual con análisis.
 
-## Patrones (por ahora, vols. 1 y 5)
-1. Los volúmenes colectivos salen de congresos de la Universidad de Alicante.
-2. Se aceptan capítulos sin datos de alumnos si analizan sistemas o artefactos con un método explícito.
-3. Un tema se repite: la máquina produce y la persona sigue siendo central. Es la tesis de nuestro capítulo.
-4. La forma real no siempre sigue la guía: ortografía estadounidense en el vol. 1 y coma serial en el vol. 5. Seguimos la guía.
-5. Las citas en el texto son autor-fecha en los dos volúmenes. Es un argumento a favor de usar Harvard.
+## Patrones de la serie (vols. 1, 3, 4 y 5; el 2 es una monografía sobre videojuegos MOBA, poco relevante)
+1. Los volúmenes colectivos salen de congresos o proyectos de la Universidad de Alicante. El comité y los editores están muy presentes como autores: Calvo-Ferrer en el vol. 4, Ricardo Casañ-Pitarch en el vol. 3 y Carrió-Pastor en el vol. 5.
+2. Se aceptan capítulos sin datos de alumnos: ensayos, propuestas de instrumentos con plan de validación (vol. 4, cap. 3) y comparaciones de sistemas (vol. 1, cap. 5; vol. 4, cap. 13).
+3. El tema que lo atraviesa todo es que la máquina produce y la persona sigue siendo central. Es la tesis de nuestro capítulo.
+4. ChatGPT domina como objeto de estudio, casi siempre a través de la interfaz comercial. Registrar el modelo exacto y la fecha es buena práctica (vol. 4, cap. 13), y el registro de agentes de MLLDE ya lo hace.
+5. **Huecos comunes a toda la serie:** analítica de aprendizaje y xAPI, anclaje en el MCER, ECD, gobernanza de la IA y Ley de IA. El capítulo los cubre todos.
+6. La forma real no siempre sigue la guía (ortografía estadounidense en el vol. 1, coma serial en el vol. 5). Seguimos la guía.
+7. Las citas en el texto son autor-fecha. Es un argumento a favor de usar Harvard.
