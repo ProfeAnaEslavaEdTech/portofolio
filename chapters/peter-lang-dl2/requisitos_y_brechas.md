@@ -19,6 +19,9 @@
 
 **De la colección LIDA (volumen 5 como modelo):** capítulos con hallazgos empíricos o reflexión crítica, en lingüística aplicada, adquisición de segundas lenguas, pragmática, corpus o discurso. Unas 28 páginas por capítulo con la bibliografía (estimación propia). Incluye «Notes on Contributors», listas de figuras y de tablas.
 
+**Línea temática del taller DL2 en la que se inscribe:** la principal es Assessment, Feedback and Learning Analytics. Ethics, Policy and Responsible AI in Language Education, y AI-Enhanced Language Teaching and Learning, son apoyos. Fuente: web oficial del DL2 (web.ua.es/en/dl2/jornadas-dl2/home.html).
+**Plazo de los textos escritos:** 31 de mayo de 2027, según la búsqueda web. Por confirmar con las normas completas.
+
 ## 2. Pendiente de las normas completas
 - Extensión del capítulo, en palabras o en páginas.
 - Plantilla o formato de entrega (Word, estilos).
