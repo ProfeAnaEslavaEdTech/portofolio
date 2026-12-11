@@ -29,15 +29,17 @@ Fuente: análisis del índice hecho por otro chat de Claude sobre la página del
   - El cap. 7 (apps de pronunciación) sirve para la sección de pronunciación. [Parcial: falta leerlo]
   - La IA generativa solo aparece en el cap. 6, y como fuente de materiales. No hay tutores LLM, ni datos de aprendizaje (xAPI), ni anclaje en el MCER, ni ECD.
 
-## Vol. 4. *Interfaces digitales y traducción: prácticas, enfoques y desafíos contemporáneos* (eds. Chelo Vargas-Sierra y Mary Ann Monteagudo Medina, 2026; acceso abierto, CC BY)
-Fuente: análisis del resumen y del índice hecho por otro chat de Claude. No ha leído los capítulos.
+## Vol. 4. *Interfaces digitales y traducción: prácticas, enfoques y desafíos contemporáneos* (eds. Chelo Vargas-Sierra y Mary Ann Monteagudo Medina, 2026; acceso abierto, CC BY 4.0)
+**Comprobado en el PDF** (`LIDA4_Interfaces_digitales_y_traduccion_CC-BY.pdf`): DOI 10.3726/b23367; XIV + 374 páginas; ISSN 2940-9306; financiado por el Colegio de Traductores del Perú y el proyecto alertAI (CIAICO/2024/238).
+**Cap. 3, comprobado:** Calvo-Ferrer, J. R., and Muñoz-Villena, A. J. (2026). ‘Student Perceptions of AI-Assisted Translation in Translator Education: Development of the Perceptions of AI-Assisted Translation Scale (PAATS)’. In C. Vargas-Sierra and M. A. Monteagudo Medina (eds), *Interfaces digitales y traducción: prácticas, enfoques y desafíos contemporáneos*, pp. 53–69. Language in the Digital Age, 4. Berlin: Peter Lang. doi:10.3726/b23367. Presenta un instrumento de 26 ítems tipo Likert, derivado por análisis de contenido de una fuente cualitativa, y un plan de validación en tres fases redactado en futuro («will be established», «will proceed»). Se publica sin datos. Su aportación, según los autores, es triple: el instrumento listo para usar, su derivación sistemática y el plan de validación.
+Resto del volumen: análisis del índice hecho por otro chat de Claude, sin leer los capítulos.
 - **Tesis de los editores:** la traducción está «entre la automatización y la mediación experta». El enfoque no es tecnocéntrico: la traducción es una práctica situada.
 - **Extensión:** 15 capítulos, 10 en español y 5 en inglés.
 - **Temas:** identidad profesional; formación de traductores; simplificación y accesibilidad cognitiva (lenguaje claro y lectura fácil con LLM); posedición y experiencia de usuario; terminología; traducción jurídica; política lingüística y audiodescripción.
 - **Métodos:** ensayos; estudios de aula; **construcción de instrumentos** (cap. 3, escala PAATS, de Calvo-Ferrer, editor de la serie, y Muñoz-Villena, con un plan de análisis y todavía sin validar; cap. 8, cuestionario de experiencia de usuario); experimentos con LLM (cap. 7, consistencia de ChatGPT-4 en lectura fácil; cap. 9, herramientas con y sin revisión humana); comparación de salidas de traducción automática con la fecha registrada (cap. 13).
 - **Relevancia para el capítulo:**
   - El marco «no tecnocéntrico, práctica situada, mediación experta» encaja con la tesis de que la IA automatiza y una persona decide.
-  - **El cap. 3 es el precedente más cercano de método:** un instrumento propuesto, con su plan de validación, publicado sin datos. Es lo mismo que haría nuestro capítulo con las métricas. Además es del editor de la serie.
+  - **El cap. 3 es el precedente más cercano de método (comprobado):** un instrumento derivado por análisis de contenido, con su plan de validación, publicado sin datos. Es la misma estructura que tendría nuestro capítulo: los descriptores del MCER → fichas de evidencia → métricas xAPI, más el plan de validación. Además es de un editor de la serie.
   - El cap. 7 (variabilidad de las salidas del LLM) sostiene que el rol lo fija el código y no los parámetros del modelo (prueba de estabilidad).
   - No hay analítica de aprendizaje, ni anclaje en el MCER, ni Ley de IA.
 
