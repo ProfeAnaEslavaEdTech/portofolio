@@ -26,7 +26,7 @@ Tú te encargarías del marco teórico (de los ejercicios a las tareas automatiz
 1. Tu opinión sobre el título, las palabras clave y el resumen, y los cambios que quieras.
 2. Si puedes codificar a ciegas una muestra de unos 40 descriptores del MCER, para calcular el acuerdo entre los dos. Sería el dato empírico del capítulo.
 3. Las páginas exactas de tu capítulo «Pyramid of Game Elements: A Review of the State-of-the-Art», en el volumen 3 de LIDA, para citarlo.
-4. Si sabes si la cuota de ponente del taller nos cubre a los dos para publicar sin coste.
+4. Yo pagué la cuota de ponente del taller. ¿Sabes si cubre también al coautor para publicar sin coste?
 
 Un abrazo,
 Ana
