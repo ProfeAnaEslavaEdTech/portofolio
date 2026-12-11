@@ -3,6 +3,7 @@
 Sustituye a la v0.1. Sigue la línea coordinada de los dos autores: la charla DL2 (`DL2_2026_EN.pptx`) y el póster «Task Automation with an AI Voice Agent in ICALL: A CEFR-Anchored xAPI Profile at w3id.org/mllde» (`posters/cilidi-2027/`), que no se presenta en ningún congreso. Su título es el nombre de la línea común de Ricardo y Ana y se conserva tal cual.
 
 **Título provisional:** Task Automation in ICALL: An Evidence-Centred Design for xAPI CEFR-Anchored Speaking Assessment
+**Alcance (Ana, 11 dic. 2026):** todavía no se evalúa. Lo que existe son las IRI y las métricas del perfil xAPI para automatizar las tareas. La evaluación es el diseño que el modelo propone sobre ellas, en su siguiente ciclo SAM. El capítulo no afirma que se evalúe, y el título, el resumen y las palabras clave están en revisión por esa razón.
 **Marco metodológico:** investigación en ciencia del diseño (design science research), con el evidence-centred design (ECD) para el paso de los descriptores a las fichas de evidencia, y evaluación ex ante del artefacto. Las referencias están por comprobar.
 **Sin el símbolo ≠ en el título ni en el texto:** los buscadores no lo leen (decisión de los autores, 11 dic. 2026). El título de la charla del 3 de diciembre se queda como se dio.
 **Palabras clave (EOI):** speaking assessment; AI governance; human in the loop; Common European Framework of Reference for Languages (CEFR); mobile-first language learning
