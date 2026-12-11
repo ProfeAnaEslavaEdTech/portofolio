@@ -60,3 +60,23 @@ Resto del volumen: análisis del índice hecho por otro chat de Claude, sin leer
 6. **Huecos comunes a toda la serie:** analítica de aprendizaje y xAPI, anclaje en el MCER, ECD, gobernanza de la IA y Ley de IA. El capítulo los cubre todos.
 7. La forma real no siempre sigue la guía (ortografía estadounidense en el vol. 1, coma serial en el vol. 5). Seguimos la guía.
 8. Las citas en el texto son autor-fecha. Es un argumento a favor de usar Harvard.
+
+## Frecuencia de destrezas en los capítulos de aprendizaje de lenguas (vols. 3 y 5)
+Clasificación propia hecha a partir de los títulos y, en el vol. 5, de los resúmenes del prefacio (caps. 1 a 6). No se ha hecho con los textos completos y la ha hecho una sola persona: es orientativa. Cada capítulo cuenta una vez, por su destreza principal. Se excluyen los capítulos que no tratan del aprendizaje: vol. 5, caps. 2 (sesgo de la IA), 9 (corpus de habla adolescente), 12 y 13 (discurso en redes). Los vols. 1, 2 y 4 son de traducción o de discurso y no entran.
+
+| Destreza principal | N.º | Capítulos |
+|---|---|---|
+| General, sin destreza concreta (plataforma, gamificación, metodología) | 6 | v3: 1, 4, 8, 9, 12, 13 |
+| Vocabulario | 3 | v3: 10; v5: 4, 5 |
+| Pragmática | 3 | v5: 1, 6, 11 |
+| Traducción y mediación | 3 | v3: 3, 5; v5: 7 |
+| Pronunciación | 2 | v3: 7; v5: 10 |
+| Gramática | 1 | v3: 2 |
+| Escritura | 1 | v5: 3 |
+| Lectura y materiales | 1 | v3: 6 |
+| Expresión e interacción oral | 1 | v3: 11 (podcast en intercambio virtual; clasificación tentativa) |
+| Estrategias de aprendizaje | 1 | v5: 8 |
+| **Total** | **22** | |
+
+**Subconjunto con IA generativa (lo más cercano a ICALL):** 3 capítulos. Son v3: 6 (materiales de lectura generados con IA), v5: 1 (el tono en las apps de IA, pragmática) y v5: 3 (escritura con IA generativa).
+**Expresión oral con IA: 0 capítulos.** Ningún capítulo de la serie trata la práctica oral con un agente de IA. Los dos de pronunciación evalúan apps o revisan el estado de la cuestión, según sus títulos.
