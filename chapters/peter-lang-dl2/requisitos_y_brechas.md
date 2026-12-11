@@ -1,5 +1,7 @@
 # Capítulo Peter Lang (LIDA): requisitos, lo que hay y lo que falta
 
+**Título provisional:** Task Automation in ICALL: An Evidence-Centred Design for xAPI CEFR-Anchored Speaking Assessment
+
 ## 1. Requisitos conocidos
 
 **De la convocatoria (EOI):** escrito en inglés. Original, inédito y sin estar en evaluación en otro sitio. Revisión por pares y aprobación editorial. Gratis para quien pagó la cuota de ponente. Las normas completas llegan solo a quien envía la EOI.
@@ -34,7 +36,7 @@
 - El resumen, el título y las palabras clave de la EOI.
 
 ## 4. Lo que falta
-1. **Método.** El capítulo es una propuesta de diseño, no un estudio empírico con alumnos. Hay que declararlo y nombrar el método, por ejemplo investigación basada en el diseño (design-based research) o ciencia del diseño (design science research), con sus fuentes comprobadas. Sin esta sección, un revisor de LIDA preguntará dónde está la investigación.
+1. **Método.** El capítulo es una propuesta de diseño, no un estudio empírico con alumnos. El método elegido es la ciencia del diseño (design science research) con el evidence-centred design (ECD), y así lo anuncia el título. Faltan sus fuentes comprobadas. Sin esta sección, un revisor de LIDA preguntará dónde está la investigación.
 2. **Preguntas de investigación,** explícitas en la introducción.
 3. **Revisión de la literatura** más allá de Kang: ICALL y agentes conversacionales, HITL (human in the loop) con una fuente académica y no solo IBM Think, xAPI en el aprendizaje de lenguas, y la evaluación automática del habla. Todas las referencias, comprobadas en el registro del editor.
 4. **Evidencia que sostenga el modelo sin publicar resultados de auditoría,** que no son públicos. Opciones: un caso ilustrativo con datos sintéticos (una sesión y un descriptor), la reconstrucción de una banda paso a paso, o la conformidad del perfil con la norma IEEE 9274.1.1-2023.
