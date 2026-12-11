@@ -1,5 +1,7 @@
 # Esquema del capítulo v0.3: propuesta ajustada al perfil de LIDA
 
+> Sustituido por `chapter_outline_v0.4_EN.md` el 11 de diciembre de 2026.
+
 Sustituye a la v0.2 si Ana y Ricardo la aprueban. Parte del análisis de los cinco volúmenes (`analisis_volumenes_LIDA.md`).
 
 **Título (en el formulario de la EOI):** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Speaking Metrics
