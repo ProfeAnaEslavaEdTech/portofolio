@@ -2,7 +2,8 @@
 
 Sustituye a la v0.1. Sigue el hilo de la charla DL2 (`DL2_2026_EN.pptx`), que es la línea elegida por los autores.
 
-**Título provisional:** Measure ≠ Decide: Auditable CEFR-Anchored Speaking Assessment with xAPI and a Human in the Loop
+**Título provisional:** Measure, Not Decide: Auditable CEFR-Anchored Speaking Assessment with xAPI and a Human in the Loop
+**Sin el símbolo ≠ en el título ni en el texto:** los buscadores no lo leen (decisión de los autores, 11 dic. 2026). El título de la charla del 3 de diciembre se queda como se dio.
 **Palabras clave (EOI):** speaking assessment; AI governance; human in the loop; Common European Framework of Reference for Languages (CEFR); mobile-first language learning
 **Autores:** Ana Eslava-Graterol y Ricardo Casañ-Pitarch, Universitat Politècnica de València (UPV)
 **Aportación de cada autor:** Ricardo, la automatización de tareas con IA. Ana, las métricas y el perfil xAPI.
@@ -30,7 +31,7 @@ Diapositivas 7 a 11.
 
 ## 3. The MLLDE model: open, but governed (≈ 1.300) · conjunta
 Diapositivas 12 a 14. La persona en el loop al principio (la especialista diseña la base, las fichas de evidencia y los guardarraíles) y al final (la IA compara, el motor (determinista) calcula y una persona acepta el nivel). Un turno completo, paso a paso.
-**Fuentes:** definición de HITL (human in the loop, persona en el bucle); registro de agentes; registro v0.8.3 (Measure ≠ Decide acumulativo).
+**Fuentes:** definición de HITL (human in the loop, persona en el bucle); registro de agentes; registro v0.8.3 (medir no es decidir, de forma acumulativa).
 
 ## 4. From a CEFR can-do to an auditable record (≈ 1.400) · Ana
 Diapositivas 15 a 17. El recorrido can-do → identificador → IRI → sentencia xAPI → LRS. Un descriptor paso a paso (en.spk.b1.give-reasons). Los 166 identificadores bajo w3id.org/mllde y las tres plantillas: adapted, completed-measurement y progressed-level. Cómo se reconstruye una decisión desde el LRS.
