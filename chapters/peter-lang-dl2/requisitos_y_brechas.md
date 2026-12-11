@@ -1,8 +1,8 @@
 # Capítulo Peter Lang (LIDA): requisitos, lo que hay y lo que falta
 
-**Título provisional:** Task Automation in ICALL: An Evidence-Centred Design for xAPI CEFR-Anchored Speaking Assessment
+**Título provisional:** Task Automation in ICALL: An Evidence-Centred Design of CEFR-Anchored xAPI Metrics
 
-**Alcance (Ana, 11 dic. 2026):** todavía no se evalúa. Lo que existe son las IRI y las métricas del perfil xAPI para automatizar las tareas. La evaluación es el diseño que el modelo propone sobre ellas, en su siguiente ciclo SAM. El capítulo no afirma que se evalúe, y el título, el resumen y las palabras clave están en revisión por esa razón.
+**Alcance (Ana, 11 dic. 2026):** todavía no se evalúa. Lo que existe son las IRI y las métricas del perfil xAPI para automatizar las tareas. La evaluación es el diseño que el modelo propone sobre ellas, en su siguiente ciclo SAM. El capítulo no afirma que se evalúe, y el título, el resumen y las palabras clave se ajustaron a ese alcance (aprobados por Ana el 11 dic. 2026).
 ## 1. Requisitos conocidos
 
 **De la convocatoria (EOI):** escrito en inglés. Original, inédito y sin estar en evaluación en otro sitio. Revisión por pares y aprobación editorial. Gratis para quien pagó la cuota de ponente. Las normas completas llegan solo a quien envía la EOI.
