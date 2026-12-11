@@ -17,6 +17,7 @@
 - Las citas en otra lengua llevan traducción al inglés entre corchetes.
 - Remite a las Copyright Guidelines de Peter Lang, que no tenemos.
 
+**Volúmenes de LIDA hasta hoy:** 1, traducción económica y traducción automática (obra colectiva, 2024). 2, interacción en videojuegos MOBA (monografía, 2024). 3, *Digital Language Learning: New Approaches and Methods* (obra colectiva, 2025). 4, interfaces digitales y traducción (obra colectiva, 2026). 5, *Transforming Language Learning and Communication Across Multilingual and Digital Contexts* (obra colectiva, 2026). Dos de los cinco son de traducción y dos de aprendizaje de lenguas.
 **De la colección LIDA (volumen 5 como modelo):** capítulos con hallazgos empíricos o reflexión crítica, en lingüística aplicada, adquisición de segundas lenguas, pragmática, corpus o discurso. Unas 28 páginas por capítulo con la bibliografía (estimación propia). Incluye «Notes on Contributors», listas de figuras y de tablas.
 
 **Línea temática del taller DL2 en la que se inscribe:** la principal es Assessment, Feedback and Learning Analytics. Ethics, Policy and Responsible AI in Language Education, y AI-Enhanced Language Teaching and Learning, son apoyos. Fuente: web oficial del DL2 (web.ua.es/en/dl2/jornadas-dl2/home.html).
